@@ -42,7 +42,3 @@ git add .
 git commit -m "your message"
 git push
 ```
-
-## Notes
-- Unity-generated folders are ignored via `.gitignore` (`Library/`, `Temp/`, `Logs/`, etc.).
-- Avoid committing large build artifacts (APK/AAB). Use GitHub Releases or an artifact store for distribution.
